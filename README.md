@@ -40,6 +40,10 @@ I led the technical build on a team of three:
 
 Before the arm moves, the program shows a labeled snapshot of what the camera saw, prints the plan, and waits for Enter.
 
+![Labeled camera view from a demo run](media/camera-view.jpg)
+
+*The labeled snapshot from a real run. Each white box is a spot the camera samples. The supply row (S1–S4) is in a different order from the pattern (P1–P4), and P2 is empty, so the arm leaves B2 empty in the copy.*
+
 **No machine learning is used.** The design is deliberately scripted and deterministic. In a 5-hour hackathon it was reliable, easy to debug, and fully explainable to the judges. Imitation learning (see [Future work](#future-work)) is the natural next step.
 
 ## Hardware

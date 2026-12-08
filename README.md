@@ -1,8 +1,10 @@
 # SO-101 Pattern Copier
 
-**🥇 1st place, Bergen Community College Robotics Hack (December 2026), out of 6 teams. Built in 5 hours.**
+** 1st place, Bergen Community College Robotics Hack (December 2026), out of 6 teams. Built in 5 hours.**
 
-https://github.com/user-attachments/assets/VIDEO_PLACEHOLDER
+
+https://github.com/user-attachments/assets/a7fe0518-97f6-4689-826f-7b6d374335a7
+
 
 *The arm reading a color pattern and rebuilding it (real speed, 34 s).*
 

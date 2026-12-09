@@ -16,15 +16,6 @@ A robot arm that **looks at a row of colored blocks and builds a copy of the pat
 
 Most industrial robot arms are programmed for one narrow, repetitive task. This project keeps the reliability of pre-taught movements but makes the arm **change what it does based on what the camera sees**. The same idea, with more time and training, could sort items by type in a recycling or waste-sorting facility.
 
-## My role
-
-I led the technical build on a team of three:
-
-- **Ran the AI-assisted development.** I directed Claude Code to write the Python, tested every version on the real hardware, and changed the requirements as we learned (for example, making the arm skip a missing color instead of stopping).
-- **Calibrated the arms and taught all 19 positions,** guiding a teammate through each adjustment so every grab was clean and precise.
-- **Diagnosed the hardware problems:** tracked connection drops down to a USB hub, and fixed a wrist joint that wouldn't follow by measuring its true range of motion and recalibrating from its midpoint.
-- **Gave the pitch and live demo** to three judges, including a run where a judge set the blocks in a random order of their choosing.
-
 ## How it works
 
 ```
@@ -140,9 +131,9 @@ python teach_poses.py S3_down B1_down
 
 ## Credits
 
-- Built by Marcin Hejzner with a team of three at the Bergen Community College Robotics Hack.
+- Built by a team of three at the Bergen Community College Robotics Hack. Marcin Hejzner led the software (with Claude Code), the arm calibration and position teaching, and the pitch.
 - Arm control and calibration use [Hugging Face LeRobot](https://github.com/huggingface/lerobot).
-- **AI disclosure:** the Python code was written with Claude Code (an AI coding assistant) under my direction: I set the requirements, ran it on the hardware, diagnosed problems and iterated. The organizers allowed and encouraged AI use. Hardware setup, calibration, teaching positions and the pitch were done by hand.
+- **AI disclosure:** the Python code was written with Claude Code, an AI coding assistant, which the organizers allowed and encouraged. Requirements, hardware testing, debugging, calibration, position teaching and the pitch were done by hand.
 
 ## License
 
